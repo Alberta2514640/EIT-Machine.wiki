@@ -1,1 +1,2 @@
-# PySimple GUI
+# PySimpleGUI - GUI Framework
+The majority of experience of the team in designing GUIs was with Java, however we found the options of swing and JavaFX to be relatively dated. In addition, the micro-controller and EIT code(pyEIT) is in Python, and using a python based framework would allow for better environment control, and avoid any issues or complications that may arise from using different languages with different syntax. We found that PySimpleGUI would reduce the burden of having to learn an entirely new framework from scratch, due to the simplicity and how it was designed for users who have relatively low experience in designing GUI's or GUI frameworks.  
