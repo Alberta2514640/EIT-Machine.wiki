@@ -19,13 +19,14 @@ The expected functionality of the GUI is as follows:
 * Real-time preview for waveform using a graph
 * Incorporate the pyEIT library into the GUI
 
+## Planning
 As part of our initial process, we designed a mock up of the GUI using Figma, as presented below:
 ![](https://github.com/Alberta2514640/picoAWG/blob/capstone/AWG_DesktopApp/GUIDesign/Figma.png)
-Our goal was to develop a simple, compact and fluid GUI.
+Our goal was to develop a simple, compact and fluid GUI. For the
+
+## Implementation
 
 
-
-## Design Process
 
 
 
