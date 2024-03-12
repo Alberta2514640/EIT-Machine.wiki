@@ -38,7 +38,7 @@ Here is the documentation/explanation for the functions written for the GUI.
 This function handles sending messages over a serial connection, in this case sending a message to the Raspberry Pi Pico.
 
 **Parameters:**
-message: Takes in a message containing the message to be sent over the serial connection.
+* message: Takes in a message containing the message to be sent over the serial connection.
 
 
 ### make_window(mode, theme = None):
@@ -48,7 +48,7 @@ This function creates the main GUI window based off of the layout
 This function handles the changing of channels and updates the parameters accordingly. It begins by saving the current channel parameters and statuses to the global variables and then sends a serial message containing a message and some data. Finally, it updates the window with the parameters of the selected channel.
 
 **Parameters:**
-window: Takes in the current window so that the function can make modifications to it.
+* window: Takes in the current window so that the function can make modifications to it.
 
 
 ## Graphing
