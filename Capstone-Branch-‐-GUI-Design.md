@@ -1,7 +1,7 @@
 # Development of the GUI using PySimpleGUI
 As stated in the design rationale for the software, we decided to use Python and the library PySimpleGUI. 
 
-## Structure of the GUI
+## Functionality of the GUI
 The expected functionality of the GUI is as follows:
 * Allow for switching between channels
   * 16 different channels
