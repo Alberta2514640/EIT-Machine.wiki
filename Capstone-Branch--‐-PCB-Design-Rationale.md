@@ -38,7 +38,16 @@ Most of the analog 16:1 muxes on the market seem to be controlled with a paralle
 
 There will be four muxes. These will mux the current source, current sink, and voltage sense 1 and 2 pins to accommodate the EIT and make it so that we have the most flexible implementation possible. In this configuration we will be able to perform adjacent mode and polar mode EIT, which are the two most common methods and the ones which are officially supported by pyEIT. In the future, the device will also be able to accommodate more esoteric EIT measurement modes, such as diagonal mode. 
 
-The DG506A 16:1 mux used in the reference design has variants manufactured by multiple different manufacturers. The one used in the design is from Analog Devices, the ADG506A. This mux is of an old design and has a relatively large on-resistance of about 150 to 200 Ohms. There are also stock issues associated with sourcing older ICs that are being manufactured anymore. Instead, the next-generation mux SN74HC595 from Texas Instruments will be used.  This mux also has the advantage of having better on resistance. 
+The DG506A 16:1 mux used in the reference design has variants manufactured by multiple different manufacturers. The one used in the design is from Analog Devices, the ADG506A. This mux is of an old design and has a relatively large on-resistance of about 150 to 200 Ohms. There are also stock issues associated with sourcing older ICs that are being manufactured anymore. Instead, the next-generation mux SN74HC595 from Texas Instruments will be used.  This mux also has the advantage of having better on resistance.
+
+# Future Changes
+
+Possible future design changes are listed below in no particular order, based on experience learning KiCAD and general PCB design during this capstone project.
+
+* The large number of resistors and capacitors could be alleviated by using resistor network ICs instead.
+* Using smaller SMD passives would make it much easier to lay them out, especially for ICs with many power pins such as the AD9512.
+* Check the PCB manufacturer specifications BEFORE you start the PCB design. Do NOT just use the default values!
+* [more soon]
 
 # References 
 
