@@ -47,7 +47,12 @@ Possible future design changes are listed below in no particular order, based on
 * The large number of resistors and capacitors could be alleviated by using resistor network ICs instead.
 * Using smaller SMD passives would make it much easier to lay them out, especially for ICs with many power pins such as the AD9512.
 * Check the PCB manufacturer specifications BEFORE you start the PCB design. Do NOT just use the default values!
-* [more soon]
+* The +-15 volt rail is actually too wide for the ADA4817 op-amp, so we pivoted to using the regular 0-5 volt supply instead. In the future, it would be better to use another DC-DC converter for this purpose, maybe one from the same family, like the IA0305D.
+* Due to a design oversight, the user must toggle a physical switch on the board to switch between EIT generation and AWG on port 1. This can be alleviated in the future with a software switch.
+* If the AWG part is eliminated, the expensive AD9512, AD9106, and ADA4817-2 chips can be eliminated from the design, dramatically reducing board size/cost and component count.
+* If the EIT part is eliminated, the expensive INA849, AD630, AD1406 chips can be eliminated from the design, dramatically reducing board size/cost and component count.
+* It would have been much better to make multiple revisions of the board, scaling up its capabilities as we go. This would have allowed us to identify manufacturing bottlenecks earlier and would have allowed us to start work on the hardware implementation much sooner.
+  * Manufacturing headaches were one of the major pain points in our project!
 
 # References 
 
